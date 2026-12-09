@@ -668,7 +668,7 @@ function Noticias() {
         <div className="grid md:grid-cols-2 gap-6 items-end mb-12">
           <SectionTitle ghost="News" eyebrow="actualidad" title="Últimas noticias" center={false} />
           <p className="text-gray-600 leading-relaxed md:mb-10">
-            Eventos, actividades y jornadas de la Asociación de Lupus El Salvador, y lo que se ha dicho de nosotros en la prensa.
+            Eventos, actividades y jornadas de FundaLupus El Salvador, y lo que se ha dicho de nosotros en la prensa.
           </p>
         </div>
 
@@ -830,7 +830,7 @@ function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 py-5 text-center text-xs text-primary-200">
-          <p>2026 © Asociación de Lupus El Salvador · Toda la información es educativa, no reemplaza la consulta médica.</p>
+          <p>2026 © Funda Lupus El Salvador · Toda la información es educativa, no reemplaza la consulta médica.</p>
         </div>
       </div>
     </footer>
